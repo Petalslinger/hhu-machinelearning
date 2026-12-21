@@ -1,0 +1,8 @@
+# IDE / 本地构建产物
+.idea/
+.build/
+
+# 临时文件与备份
+_tmp_*
+*.bak
+*.tmp
